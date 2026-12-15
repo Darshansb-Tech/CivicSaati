@@ -18,6 +18,8 @@ import {
   LogOut
 } from 'lucide-react'
 
+import { SpeedInsights } from '@vercel/speed-insights/react'
+
 import { supabase } from './lib/supabase'
 import { getReports } from './utils/reportStorage'
 import type { Report } from './utils/reportStorage'
@@ -363,6 +365,7 @@ function App() {
           <Route path="/admin" element={<AdminGuard />} />
         </Routes>
       </Suspense>
+      <SpeedInsights />
     </BrowserRouter>
   )
 }
